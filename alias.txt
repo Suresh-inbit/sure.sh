@@ -1,0 +1,19 @@
+#open this file
+alias myalias="nano ~/.oh-my-zsh/custom/plugins/myalias/myalias.plugin.zsh"
+
+# general aliases
+alias down="cd ~/Downloads"
+alias doc="cd ~/Documents"
+
+# diagnostics
+alias dfh="df -h"
+alias dus="du -sh"
+alias duh="du -h --max-depth=1 | sort -hr"
+alias shome="cd /4tb_hdd2/suresh/"
+alias pingg="echo Sending Requests to Google DNS server to check Internet Connectivity & ping 8.8.8.8"
+
+#ssh
+alias fclab="ssh -L 8888:localhost:8888 cilab"
+alias clab="ssh cilab"
+alias hosts="awk '/^[[:space:]]*Host[[:space:]]/ {host=\$2} /^[[:space:]]*HostName[[:space:]]/ {printf \"\\033[31m%s\\033[0m -> \\033[32m%s\\033[0m \\n\", host, \$2}' ~/.ssh/config"
+alias sshconfig="nano ~/.ssh/config"
