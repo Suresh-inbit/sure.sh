@@ -1,0 +1,6 @@
+# lab server paths
+alias shome="cd /4tb_hdd2/suresh/"
+
+# lab ssh
+alias fclab="ssh -L 8888:localhost:8888 cilab"
+alias clab="ssh cilab"
