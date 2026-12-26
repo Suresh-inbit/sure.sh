@@ -1,0 +1,7 @@
+# general aliases
+alias down="cd ~/Downloads"
+alias doc="cd ~/Documents"
+
+# lab ssh
+alias fclab="ssh -L 8888:localhost:8888 cilab"
+alias clab="ssh cilab"

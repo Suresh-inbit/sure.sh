@@ -1,10 +1,6 @@
 # open this file
 alias myalias="nano ~/.aliases"
 
-# general aliases
-alias down="cd ~/Downloads"
-alias doc="cd ~/Documents"
-
 # diagnostics
 alias dfh="df -h"
 alias dus="du -sh"
